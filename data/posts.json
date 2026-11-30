@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-11-27T14:53:08Z",
+  "updatedAt": "2026-11-30T15:05:00Z",
   "posts": [
+    {
+      "date": "2026-11-30",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "Everything you need to master in 2027 to get rich: Agent swarms, Local AI, Grok Bot, Gemini Neon, Hermes agent, home AI lab, ambient intelligence, multi-model planning, X audience, LoRAs, and more. Focus and ambition are key.",
+      "topic": "Workflow",
+      "url": "https://x.com/AlexFinn/status/2127218587203141975"
+    },
+    {
+      "date": "2026-11-30",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "Hire Grok @Bot. (quoting detailed agent workflow that handles email: flags important, summarizes, drafts replies via voice — effectively replacing the email interface).",
+      "topic": "Workflow",
+      "url": "https://x.com/elonmusk/status/2127294666638839825"
+    },
+    {
+      "date": "2026-11-29",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "Will try early beta of Groktimus (video inputs + keyboard/mouse) and livestream. Next year Optimus will play video games in real-time while Grok handles character build and strategy.",
+      "topic": "Roadmap",
+      "url": "https://x.com/elonmusk/status/2127098052616016315"
+    },
+    {
+      "date": "2026-11-29",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "Made with Grok Imagine. (on AI-generated music video using Suno, Claude, Grok Imagine, HeyGen).",
+      "topic": "Product",
+      "url": "https://x.com/elonmusk/status/2127141042663076324"
+    },
+    {
+      "date": "2026-11-29",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "Give Grok @Bot your hardest jobs, as though you had hired an exceptional employee. Assume super-genius and keep pushing ambitious prompts.",
+      "topic": "Workflow",
+      "url": "https://x.com/elonmusk/status/2126964230603612423"
+    },
+    {
+      "date": "2026-11-28",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "Asked Gemini Neon how to be 100x more ambitious with AI. Playbook: stop building existing things, build autonomous systems and sleep loops, use local+cloud for unlimited tokens, prioritize audacious problems and taste over slop.",
+      "topic": "Workflow",
+      "url": "https://x.com/AlexFinn/status/2126798685396963513"
+    },
+    {
+      "date": "2026-11-28",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "Google Gemini Neon is the best AI model right now — smarter, faster, more token efficient. Key Antigravity tips: /swarm for parallel agents, /grill-me for planning, mobile remote control, deep research skill, knowledge work UI.",
+      "topic": "Review",
+      "url": "https://x.com/AlexFinn/status/2126496133300007067"
+    },
     {
       "date": "2026-11-27",
       "author": "Alex Finn",
@@ -13,7 +69,7 @@
       "date": "2026-11-26",
       "author": "Andrej Karpathy",
       "handle": "karpathy",
-      "text": "Asked Claude to populate a Civilization-style game map with real US data. Opus 5.5 downloaded/parsed dozens of public sources (Census, BEA, EIA, NOAA\u2026) \u2192 25 km hex grid with GDP, jobs, power, airports, parks, etc. Deployed and fun to explore.",
+      "text": "Asked Claude to populate a Civilization-style game map with real US data. Opus 5.5 downloaded/parsed dozens of public sources (Census, BEA, EIA, NOAA…) → 25 km hex grid with GDP, jobs, power, airports, parks, etc. Deployed and fun to explore.",
       "topic": "Workflow",
       "url": "https://x.com/karpathy/status/2125779541952246039"
     },
@@ -53,17 +109,9 @@
       "date": "2026-11-25",
       "author": "Sam Altman",
       "handle": "sama",
-      "text": "We\u2019re now testing Private Inference, our latest offering as part of OpenAI Private Intelligence, with a small group of customers. Stronger privacy protections for frontier AI work.",
+      "text": "We’re now testing Private Inference, our latest offering as part of OpenAI Private Intelligence, with a small group of customers. Stronger privacy protections for frontier AI work.",
       "topic": "Product",
       "url": "https://x.com/sama/status/2125638790593274259"
-    },
-    {
-      "date": "2026-11-25",
-      "author": "Sam Altman",
-      "handle": "sama",
-      "text": "I don't think I'd heard the word \"hyperstitioning\" before, but it's a good one. (quoting discussion on Anthropic / AGI race beliefs)",
-      "topic": "News",
-      "url": "https://x.com/sama/status/2125639418849714280"
     },
     {
       "date": "2026-11-25",
@@ -85,7 +133,7 @@
       "date": "2026-11-25",
       "author": "Elon Musk",
       "handle": "elonmusk",
-      "text": "Grok Bot can research the best Black Friday deals for you and confirm they\u2019re authentic.",
+      "text": "Grok Bot can research the best Black Friday deals for you and confirm they’re authentic.",
       "topic": "Workflow",
       "url": "https://x.com/elonmusk/status/2125464682580623467"
     },
@@ -93,7 +141,7 @@
       "date": "2026-11-24",
       "author": "Yann LeCun",
       "handle": "ylecun",
-      "text": "17 years \u2248 100k hours of wake time builds a strong world model; then ~20 hours of practice to learn to drive. FSD training data is far more than that.",
+      "text": "17 years ≈ 100k hours of wake time builds a strong world model; then ~20 hours of practice to learn to drive. FSD training data is far more than that.",
       "topic": "Review",
       "url": "https://x.com/ylecun/status/2125368251429314712"
     },
@@ -141,7 +189,7 @@
       "date": "2026-11-19",
       "author": "Elon Musk",
       "handle": "elonmusk",
-      "text": "\u201cGrok 4.8\u201d is currently several different model variants in beta. We\u2019re not yet sure which of the variants will go to wide release.",
+      "text": "“Grok 4.8” is currently several different model variants in beta. We’re not yet sure which of the variants will go to wide release.",
       "topic": "Roadmap",
       "url": "https://x.com/elonmusk/status/2123226994246828250"
     },
@@ -152,30 +200,6 @@
       "text": "You can create an entire company made of Grok Bots! (quoting user who wakes up to Bot having opened, tested, and merged multiple PRs).",
       "topic": "Workflow",
       "url": "https://x.com/elonmusk/status/2123475464043786417"
-    },
-    {
-      "date": "2026-11-18",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "Something is going on at Google. Released new frontier models four times in less than a month, each a major improvement. Carbon is the most intelligent model I\u2019ve ever used.",
-      "topic": "Review",
-      "url": "https://x.com/AlexFinn/status/2123171176025575701"
-    },
-    {
-      "date": "2026-11-18",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "Ran ChatGPT Astra 6.2 on my benchmark: 312.7/500, Fable 5.2 beat by 0.3. But Astra finished in 1/3 time, 1/3 price, 1/4 tokens. Efficiency matters.",
-      "topic": "Benchmark",
-      "url": "https://x.com/AlexFinn/status/2122851769311236129"
-    },
-    {
-      "date": "2026-11-17",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "Testing GPT-6.2 Astra: good, better than Astra 6 at better cost, incredible at computer use, efficient. Not matching Fable 5.2 yet; test yourself against own workflows.",
-      "topic": "Review",
-      "url": "https://x.com/AlexFinn/status/2122811334173880705"
     }
   ]
 }
