@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-11-30T15:05:00Z",
+  "updatedAt": "2026-12-02T14:52:33Z",
   "posts": [
+    {
+      "date": "2026-12-02",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "Grok Bot massive update: event-based routines, automatic purchases, deleting info from data brokers. Video covers how to 10x productivity and save tokens.",
+      "topic": "Product",
+      "url": "https://x.com/AlexFinn/status/2127951066813899114"
+    },
+    {
+      "date": "2026-12-01",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "Amazon released Ergo, a 1.1T parameter open-source MoE model (55B active) made on Amazon chips. New frontier open model increases competition; open-source is the future of AI.",
+      "topic": "News",
+      "url": "https://x.com/AlexFinn/status/2127911616348028998"
+    },
+    {
+      "date": "2026-12-01",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "RT: Grok Bot now acts as soon as an event happens (prospect replies, invoice paid, teammate Slacks you — Bot starts working).",
+      "topic": "Product",
+      "url": "https://x.com/elonmusk/status/2127884109137776855"
+    },
+    {
+      "date": "2026-12-01",
+      "author": "Jeff Bezos",
+      "handle": "JeffBezos",
+      "text": "Ergo is a new open model from Amazon: 1.1 trillion parameter mixture-of-experts (55B active per token). Fine-tune, modify, run on your hardware or Bedrock. High-performing US open-weights model.",
+      "topic": "Product",
+      "url": "https://x.com/JeffBezos/status/2127828099622695164"
+    },
+    {
+      "date": "2026-11-30",
+      "author": "Sam Altman",
+      "handle": "sama",
+      "text": "ChatGPT launched 4 years ago. AI has progressed astonishingly far. Excited for next 4 years but with reservations: need limits on how smart superintelligence can get relative to people so humans remain in control.",
+      "topic": "Roadmap",
+      "url": "https://x.com/sama/status/2127481816756216165"
+    },
+    {
+      "date": "2026-11-30",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "Anthropic released papers on lattice cryptography found via unreleased Claude models. Theoretical weaknesses in post-quantum standards for very large keys only — not a practical threat. Shows AI can find novel original research answers.",
+      "topic": "News",
+      "url": "https://x.com/AlexFinn/status/2127550958704140299"
+    },
     {
       "date": "2026-11-30",
       "author": "Alex Finn",
@@ -128,78 +176,6 @@
       "text": "RT: Grok Bot can now make phone calls.",
       "topic": "Product",
       "url": "https://x.com/elonmusk/status/2125511153145311665"
-    },
-    {
-      "date": "2026-11-25",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "Grok Bot can research the best Black Friday deals for you and confirm they’re authentic.",
-      "topic": "Workflow",
-      "url": "https://x.com/elonmusk/status/2125464682580623467"
-    },
-    {
-      "date": "2026-11-24",
-      "author": "Yann LeCun",
-      "handle": "ylecun",
-      "text": "17 years ≈ 100k hours of wake time builds a strong world model; then ~20 hours of practice to learn to drive. FSD training data is far more than that.",
-      "topic": "Review",
-      "url": "https://x.com/ylecun/status/2125368251429314712"
-    },
-    {
-      "date": "2026-11-23",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "Grok Bot can find you Black Friday deals (quoting user template that checks for deals every couple hours and notifies).",
-      "topic": "Workflow",
-      "url": "https://x.com/elonmusk/status/2124877252412281142"
-    },
-    {
-      "date": "2026-11-23",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "RT on What's new in Grok Bot 1.0: Team Bot improvements, bots join meetings, take initiative, and more.",
-      "topic": "Product",
-      "url": "https://x.com/elonmusk/status/2124681722705100862"
-    },
-    {
-      "date": "2026-11-21",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "Inkling 2 Mini (26B) fits on laptop, mutilates Qwen 3.8 27B, AA 20.1. Recommend agents download and run it for unlimited local intelligence.",
-      "topic": "Review",
-      "url": "https://x.com/AlexFinn/status/2123930655000346888"
-    },
-    {
-      "date": "2026-11-20",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "Grok Bot 1.0 just dropped and it's a MASSIVE update. First truly multiplayer AI agent. Covers all new features and how to 10x productivity in video.",
-      "topic": "Product",
-      "url": "https://x.com/AlexFinn/status/2123857014355038601"
-    },
-    {
-      "date": "2026-11-20",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "Google Gemini Carbon is the best model right now. It regularly changes the way I think; feels forward-looking and novel rather than averaging training data.",
-      "topic": "Review",
-      "url": "https://x.com/AlexFinn/status/2123612688622428257"
-    },
-    {
-      "date": "2026-11-19",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "“Grok 4.8” is currently several different model variants in beta. We’re not yet sure which of the variants will go to wide release.",
-      "topic": "Roadmap",
-      "url": "https://x.com/elonmusk/status/2123226994246828250"
-    },
-    {
-      "date": "2026-11-19",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "You can create an entire company made of Grok Bots! (quoting user who wakes up to Bot having opened, tested, and merged multiple PRs).",
-      "topic": "Workflow",
-      "url": "https://x.com/elonmusk/status/2123475464043786417"
     }
   ]
 }
