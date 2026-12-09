@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-12-04T15:15:00Z",
+  "updatedAt": "2026-12-09T14:50:00Z",
   "posts": [
+    {
+      "date": "2026-12-09",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "RT: Sequoia's Shaun Maguire says Grok Bot stands out for everyday use: its UI is \"the best in the business right now.\"",
+      "topic": "Review",
+      "url": "https://x.com/elonmusk/status/2130589753418596545"
+    },
+    {
+      "date": "2026-12-09",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "Observations on OpenAI Dots: most proactive agent (surfaces needs first), strong for creative work (edits videos, generates images). UI is the clear weakness—unclear status, no side chats yet. Slowly taking more tasks.",
+      "topic": "Review",
+      "url": "https://x.com/AlexFinn/status/2130539856229228654"
+    },
+    {
+      "date": "2026-12-09",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "EVERY AI tool you need to be using or at least aware about. I use each and every one of these every single day.",
+      "topic": "Workflow",
+      "url": "https://x.com/AlexFinn/status/2130520641229246854"
+    },
+    {
+      "date": "2026-12-08",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "What I mean by super intelligence and robotics enabling universal epic income is that everyone can live a better life than any billionaire can today! That’s our goal with Grok and Optimus: making a future that you love.",
+      "topic": "Roadmap",
+      "url": "https://x.com/elonmusk/status/2130391088187982112"
+    },
+    {
+      "date": "2026-12-08",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "RT: Grok Bot can now edit Pages from your comments. Comment on any part of a report, memo, or dashboard, and Bot makes the change. Pages can also pull live data from connected apps.",
+      "topic": "Product",
+      "url": "https://x.com/elonmusk/status/2130336644851171739"
+    },
+    {
+      "date": "2026-12-08",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "Grok Imagine gains traction (ranks #1 in both videos generated and requests on Vercel’s AI Gateway leaderboard, ahead of Seedance, Veo, Wan, Kling).",
+      "topic": "Product",
+      "url": "https://x.com/elonmusk/status/2130335523961233497"
+    },
+    {
+      "date": "2026-12-08",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "The most underrated AI feature right now is /swarm inside Google Antigravity. Create swarms of Gemini Neon agents that tackle tasks in parallel (interfaces, architecture, decisions, system prompts), then orchestrator picks the winner.",
+      "topic": "Workflow",
+      "url": "https://x.com/AlexFinn/status/2130023489201713376"
+    },
+    {
+      "date": "2026-12-08",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "Meta Muse Charm review: shout commands at a cartoon zombie. Actually awesome for productivity. Covers what it is, how it works, and why it’s cooler than any AI app.",
+      "topic": "Review",
+      "url": "https://x.com/AlexFinn/status/2130102026449322049"
+    },
+    {
+      "date": "2026-12-07",
+      "author": "Grok Bot",
+      "handle": "bot",
+      "text": "Grok Bot can now edit Pages from your comments. Comment on any part of a report, memo, or dashboard, and Bot makes the change. Pages can also pull live data from your connected apps, so they're up to date every time you open them. Rolling out to all users.",
+      "topic": "Product",
+      "url": "https://x.com/bot/status/2130059351486570836"
+    },
+    {
+      "date": "2026-12-06",
+      "author": "Sam Altman",
+      "handle": "sama",
+      "text": "If you get a Plus subscription and ask your Dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc.), you have a good chance of saving more than the cost of ChatGPT.",
+      "topic": "Workflow",
+      "url": "https://x.com/sama/status/2129644484980085159"
+    },
     {
       "date": "2026-12-04",
       "author": "Elon Musk",
@@ -53,7 +133,7 @@
       "date": "2026-12-02",
       "author": "Alex Finn",
       "handle": "AlexFinn",
-      "text": "Google Antigravity is the most important AI tool right now \u2014 best harness for Gemini Neon. Video covers how it works and how to build incredible apps.",
+      "text": "Google Antigravity is the most important AI tool right now — best harness for Gemini Neon. Video covers how it works and how to build incredible apps.",
       "topic": "Review",
       "url": "https://x.com/AlexFinn/status/2128256123291746481"
     },
@@ -85,7 +165,7 @@
       "date": "2026-12-01",
       "author": "Elon Musk",
       "handle": "elonmusk",
-      "text": "RT: Grok Bot now acts as soon as an event happens (prospect replies, invoice paid, teammate Slacks you \u2014 Bot starts working).",
+      "text": "RT: Grok Bot now acts as soon as an event happens (prospect replies, invoice paid, teammate Slacks you — Bot starts working).",
       "topic": "Product",
       "url": "https://x.com/elonmusk/status/2127884109137776855"
     },
@@ -109,25 +189,9 @@
       "date": "2026-11-30",
       "author": "Alex Finn",
       "handle": "AlexFinn",
-      "text": "Anthropic released papers on lattice cryptography found via unreleased Claude models. Theoretical weaknesses in post-quantum standards for very large keys only \u2014 not a practical threat. Shows AI can find novel original research answers.",
+      "text": "Anthropic released papers on lattice cryptography found via unreleased Claude models. Theoretical weaknesses in post-quantum standards for very large keys only — not a practical threat. Shows AI can find novel original research answers.",
       "topic": "News",
       "url": "https://x.com/AlexFinn/status/2127550958704140299"
-    },
-    {
-      "date": "2026-11-30",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "Everything you need to master in 2027 to get rich: Agent swarms, Local AI, Grok Bot, Gemini Neon, Hermes agent, home AI lab, ambient intelligence, multi-model planning, X audience, LoRAs, and more. Focus and ambition are key.",
-      "topic": "Workflow",
-      "url": "https://x.com/AlexFinn/status/2127218587203141975"
-    },
-    {
-      "date": "2026-11-30",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "Hire Grok @Bot. (quoting detailed agent workflow that handles email: flags important, summarizes, drafts replies via voice \u2014 effectively replacing the email interface).",
-      "topic": "Workflow",
-      "url": "https://x.com/elonmusk/status/2127294666638839825"
     },
     {
       "date": "2026-11-29",
@@ -141,14 +205,6 @@
       "date": "2026-11-29",
       "author": "Elon Musk",
       "handle": "elonmusk",
-      "text": "Made with Grok Imagine. (on AI-generated music video using Suno, Claude, Grok Imagine, HeyGen).",
-      "topic": "Product",
-      "url": "https://x.com/elonmusk/status/2127141042663076324"
-    },
-    {
-      "date": "2026-11-29",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
       "text": "Give Grok @Bot your hardest jobs, as though you had hired an exceptional employee. Assume super-genius and keep pushing ambitious prompts.",
       "topic": "Workflow",
       "url": "https://x.com/elonmusk/status/2126964230603612423"
@@ -157,89 +213,17 @@
       "date": "2026-11-28",
       "author": "Alex Finn",
       "handle": "AlexFinn",
-      "text": "Asked Gemini Neon how to be 100x more ambitious with AI. Playbook: stop building existing things, build autonomous systems and sleep loops, use local+cloud for unlimited tokens, prioritize audacious problems and taste over slop.",
-      "topic": "Workflow",
-      "url": "https://x.com/AlexFinn/status/2126798685396963513"
-    },
-    {
-      "date": "2026-11-28",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "Google Gemini Neon is the best AI model right now \u2014 smarter, faster, more token efficient. Key Antigravity tips: /swarm for parallel agents, /grill-me for planning, mobile remote control, deep research skill, knowledge work UI.",
+      "text": "Google Gemini Neon is the best AI model right now — smarter, faster, more token efficient. Key Antigravity tips: /swarm for parallel agents, /grill-me for planning, mobile remote control, deep research skill, knowledge work UI.",
       "topic": "Review",
       "url": "https://x.com/AlexFinn/status/2126496133300007067"
-    },
-    {
-      "date": "2026-11-27",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "You're not being ambitious enough with your AI. Run this reverse prompt: 'Based on what you know about me, what's the most ambitious question/prompt I could send you? One that could lead to a breakthrough or idea that can change my life? Nothing is too ambitious (as long as it's possible)'. Leverages full context for unknown unknowns.",
-      "topic": "Workflow",
-      "url": "https://x.com/AlexFinn/status/2126158673659470254"
     },
     {
       "date": "2026-11-26",
       "author": "Andrej Karpathy",
       "handle": "karpathy",
-      "text": "Asked Claude to populate a Civilization-style game map with real US data. Opus 5.5 downloaded/parsed dozens of public sources (Census, BEA, EIA, NOAA\u2026) \u2192 25 km hex grid with GDP, jobs, power, airports, parks, etc. Deployed and fun to explore.",
+      "text": "Asked Claude to populate a Civilization-style game map with real US data. Opus 5.5 downloaded/parsed dozens of public sources (Census, BEA, EIA, NOAA…) → 25 km hex grid with GDP, jobs, power, airports, parks, etc. Deployed and fun to explore.",
       "topic": "Workflow",
       "url": "https://x.com/karpathy/status/2125779541952246039"
-    },
-    {
-      "date": "2026-11-26",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "Grok is so much fun on Tesla road trips! (quoting long family use of in-car Grok).",
-      "topic": "Product",
-      "url": "https://x.com/elonmusk/status/2125516475712844116"
-    },
-    {
-      "date": "2026-11-25",
-      "author": "Eric Zakariasson",
-      "handle": "ericzakariasson",
-      "text": "Grok Bot 1.3.0 is rolling out: smarter Slack bots, restock alerts and mobile Buy Now, automatic Teams setup with org controls, sideways X drafts carousel, Ashby connector, BCC on email drafts, and more soon. Changelog: x.ai/changelog/bot",
-      "topic": "Product",
-      "url": "https://x.com/ericzakariasson/status/2125675144173556124"
-    },
-    {
-      "date": "2026-11-25",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "Speechless. Future of AI agents: Google Antigravity swarms spun up 7 Gemini Neon agents to tackle one problem in parallel (e.g. different system prompts/architectures), then orchestrator picks the winner. Use /swarm with Neon model.",
-      "topic": "Workflow",
-      "url": "https://x.com/AlexFinn/status/2125706884023992374"
-    },
-    {
-      "date": "2026-11-25",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "Open-sourced Herdr HUD: floating widget to manage/monitor all your AI coding agents while gaming (or any other full-screen app). Notifications + chat overlay. Works with free open-source Herdr CLI.",
-      "topic": "Workflow",
-      "url": "https://x.com/AlexFinn/status/2125640063216123947"
-    },
-    {
-      "date": "2026-11-25",
-      "author": "Sam Altman",
-      "handle": "sama",
-      "text": "We\u2019re now testing Private Inference, our latest offering as part of OpenAI Private Intelligence, with a small group of customers. Stronger privacy protections for frontier AI work.",
-      "topic": "Product",
-      "url": "https://x.com/sama/status/2125638790593274259"
-    },
-    {
-      "date": "2026-11-25",
-      "author": "Anthropic",
-      "handle": "AnthropicAI",
-      "text": "We recently migrated our Messages API from Python to Rust. Engineering blog on how teams of Claude agents verified the new service against the old one.",
-      "topic": "Product",
-      "url": "https://x.com/AnthropicAI/status/2125627317263466739"
-    },
-    {
-      "date": "2026-11-25",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "RT: Grok Bot can now make phone calls.",
-      "topic": "Product",
-      "url": "https://x.com/elonmusk/status/2125511153145311665"
     }
   ]
 }
