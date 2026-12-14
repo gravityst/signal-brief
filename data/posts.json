@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-12-11T14:50:00Z",
+  "updatedAt": "2026-12-14T15:00:00Z",
   "posts": [
+    {
+      "date": "2026-12-14",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "Access your Grok Bots from your Tesla! They can send texts (with emojis), talk to each bot, and check status at a glance.",
+      "topic": "Product",
+      "url": "https://x.com/elonmusk/status/2132311336210035130"
+    },
+    {
+      "date": "2026-12-14",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "Tesla Christmas/Holiday Update with FSD V15.1.1. Includes Grok Bot features, Santa Mode, rearview camera, popup map. Polished and confident.",
+      "topic": "Product",
+      "url": "https://x.com/elonmusk/status/2132359523713376745"
+    },
+    {
+      "date": "2026-12-14",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "Cybercab V1 is extreme optimization of fully-loaded cost per mile. All cars produced with AI4 are capable of being a Robotaxi.",
+      "topic": "Roadmap",
+      "url": "https://x.com/elonmusk/status/2132279060260642980"
+    },
+    {
+      "date": "2026-12-14",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "Taste has been solved by ChatGPT 6.3 Astra. No longer the moat. Now the moat is ambition. Astra built a full-featured game autonomously over 30 hours.",
+      "topic": "Review",
+      "url": "https://x.com/AlexFinn/status/2132411716168302695"
+    },
+    {
+      "date": "2026-12-12",
+      "author": "Sam Altman",
+      "handle": "sama",
+      "text": "6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots, and even order you a lobster salad.",
+      "topic": "Product",
+      "url": "https://x.com/sama/status/2131870791688175710"
+    },
+    {
+      "date": "2026-12-12",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "ChatGPT 6.3 Astra is simply the greatest AI model ever made. Intelligence, eagerness, joy to work with. Video covers everything to get the most out of it.",
+      "topic": "Review",
+      "url": "https://x.com/AlexFinn/status/2131627931994845506"
+    },
+    {
+      "date": "2026-12-11",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "ChatGPT 6.3 Astra is the greatest AI model: smartest, most creative, best to talk to, and burns so few tokens. Will change how people use AI.",
+      "topic": "Review",
+      "url": "https://x.com/AlexFinn/status/2131512618900996403"
+    },
+    {
+      "date": "2026-12-11",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "ChatGPT 6.3 Astra blew me away. One prompt built an incredible 3D top-down extraction shooter + 40-page AAA roadmap. Used hundreds of tool calls, only 1% usage.",
+      "topic": "Review",
+      "url": "https://x.com/AlexFinn/status/2131489665664664023"
+    },
     {
       "date": "2026-12-11",
       "author": "Elon Musk",
@@ -106,14 +170,6 @@
       "url": "https://x.com/AlexFinn/status/2130023489201713376"
     },
     {
-      "date": "2026-12-08",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "Meta Muse Charm review: shout commands at a cartoon zombie. Actually awesome for productivity. Covers what it is, how it works, and why it’s cooler than any AI app.",
-      "topic": "Review",
-      "url": "https://x.com/AlexFinn/status/2130102026449322049"
-    },
-    {
       "date": "2026-12-07",
       "author": "Grok Bot",
       "handle": "bot",
@@ -144,94 +200,6 @@
       "text": "Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency.",
       "topic": "News",
       "url": "https://x.com/elonmusk/status/2128796425622552680"
-    },
-    {
-      "date": "2026-12-04",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "Just ask Grok (on AI-related crypto vulnerability discussion for P-256 curve).",
-      "topic": "Product",
-      "url": "https://x.com/elonmusk/status/2128798065846817220"
-    },
-    {
-      "date": "2026-12-03",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "Chaos is a ladder. Now is the time to use Gemini Neon to build something that changes the world amid panic and opportunity.",
-      "topic": "Workflow",
-      "url": "https://x.com/AlexFinn/status/2128544025829621953"
-    },
-    {
-      "date": "2026-12-03",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "Major companies (Amazon, Anthropic, Apple, Google, Microsoft, OpenAI, etc.) teaming up with US gov to push post-quantum crypto standards. Optimistic if smartest people collaborate on AI.",
-      "topic": "News",
-      "url": "https://x.com/AlexFinn/status/2128343998368755909"
-    },
-    {
-      "date": "2026-12-03",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "Welcome to the singularity. (on AI-related video)",
-      "topic": "Roadmap",
-      "url": "https://x.com/elonmusk/status/2128390246526259502"
-    },
-    {
-      "date": "2026-12-03",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "Cool (on Grok Imagine upgrade being the best video model from a single reference image).",
-      "topic": "Product",
-      "url": "https://x.com/elonmusk/status/2128372269663519108"
-    },
-    {
-      "date": "2026-12-02",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "Google Antigravity is the most important AI tool right now — best harness for Gemini Neon. Video covers how it works and how to build incredible apps.",
-      "topic": "Review",
-      "url": "https://x.com/AlexFinn/status/2128256123291746481"
-    },
-    {
-      "date": "2026-12-02",
-      "author": "Sam Altman",
-      "handle": "sama",
-      "text": "Dots come to Plus today! And the EU. Also a redesign of the ChatGPT app I like much better.",
-      "topic": "Product",
-      "url": "https://x.com/sama/status/2128248766792618217"
-    },
-    {
-      "date": "2026-12-02",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "Grok Bot massive update: event-based routines, automatic purchases, deleting info from data brokers. Video covers how to 10x productivity and save tokens.",
-      "topic": "Product",
-      "url": "https://x.com/AlexFinn/status/2127951066813899114"
-    },
-    {
-      "date": "2026-12-01",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "Amazon released Ergo, a 1.1T parameter open-source MoE model (55B active) made on Amazon chips. New frontier open model increases competition; open-source is the future of AI.",
-      "topic": "News",
-      "url": "https://x.com/AlexFinn/status/2127911616348028998"
-    },
-    {
-      "date": "2026-12-01",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "RT: Grok Bot now acts as soon as an event happens (prospect replies, invoice paid, teammate Slacks you — Bot starts working).",
-      "topic": "Product",
-      "url": "https://x.com/elonmusk/status/2127884109137776855"
-    },
-    {
-      "date": "2026-12-01",
-      "author": "Jeff Bezos",
-      "handle": "JeffBezos",
-      "text": "Ergo is a new open model from Amazon: 1.1 trillion parameter mixture-of-experts (55B active per token). Fine-tune, modify, run on your hardware or Bedrock. High-performing US open-weights model.",
-      "topic": "Product",
-      "url": "https://x.com/JeffBezos/status/2127828099622695164"
     }
   ]
 }
