@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-12-14T15:00:00Z",
+  "updatedAt": "2026-12-16T15:00:00Z",
   "posts": [
+    {
+      "date": "2026-12-16",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "Neuralink user used Grok Bot to build a bed control app and moved it. Living proof of implant + AI.",
+      "topic": "Product",
+      "url": "https://x.com/elonmusk/status/2133128893729317371"
+    },
+    {
+      "date": "2026-12-16",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "ChatGPT Skydive is the biggest product release of 2026 and potentially AGI. Video covers 11 mind-blowing use cases.",
+      "topic": "Review",
+      "url": "https://x.com/AlexFinn/status/2132989727003558079"
+    },
+    {
+      "date": "2026-12-15",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "Grok Bot upgrades: code mode turns routines into repeatable scripts. Twice as fast, 30% fewer tokens on complex tasks.",
+      "topic": "Product",
+      "url": "https://x.com/elonmusk/status/2132974018571681861"
+    },
+    {
+      "date": "2026-12-15",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "It will be a wild ride! (on the invisible AI frontier)",
+      "topic": "News",
+      "url": "https://x.com/elonmusk/status/2132980224761688469"
+    },
+    {
+      "date": "2026-12-15",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "Video game industry is the single biggest opportunity in AI. Developers refuse it; solo AI builders will overthrow the $100B+ industry. Building multiplayer extraction shooter.",
+      "topic": "Review",
+      "url": "https://x.com/AlexFinn/status/2132927656756924780"
+    },
+    {
+      "date": "2026-12-15",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "Make and manage apps with Grok Bot. Build and deploy apps with hosting, database, and user sign-in built in.",
+      "topic": "Product",
+      "url": "https://x.com/elonmusk/status/2132729718835425443"
+    },
+    {
+      "date": "2026-12-15",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "ChatGPT Skydive is AGI. Nonstop use; can't find a single computer task it can't do better and faster than humans. 20 iPhone-level moments.",
+      "topic": "Review",
+      "url": "https://x.com/AlexFinn/status/2132637702671700199"
+    },
+    {
+      "date": "2026-12-14",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "DeepSeek-V4.1-Flash open-sourced. Rivals larger models on SWE Sweep, Sonnet 5.5 level. Approaching RSI. China not slowing down.",
+      "topic": "News",
+      "url": "https://x.com/AlexFinn/status/2132560240285790297"
+    },
+    {
+      "date": "2026-12-14",
+      "author": "Sam Altman",
+      "handle": "sama",
+      "text": "Chat and Work now one simplified experience in ChatGPT. Higher reasoning auto for complex tasks; built-in browser and file create/edit. Rolling out to Pro.",
+      "topic": "Product",
+      "url": "https://x.com/sama/status/2132547936395403413"
+    },
+    {
+      "date": "2026-12-14",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "Taste has been solved by ChatGPT 6.3 Astra. No longer the moat. Now the moat is ambition. Astra built a full-featured game autonomously over 30 hours.",
+      "topic": "Review",
+      "url": "https://x.com/AlexFinn/status/2132411716168302695"
+    },
     {
       "date": "2026-12-14",
       "author": "Elon Musk",
@@ -26,14 +106,6 @@
       "url": "https://x.com/elonmusk/status/2132279060260642980"
     },
     {
-      "date": "2026-12-14",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "Taste has been solved by ChatGPT 6.3 Astra. No longer the moat. Now the moat is ambition. Astra built a full-featured game autonomously over 30 hours.",
-      "topic": "Review",
-      "url": "https://x.com/AlexFinn/status/2132411716168302695"
-    },
-    {
       "date": "2026-12-12",
       "author": "Sam Altman",
       "handle": "sama",
@@ -50,20 +122,12 @@
       "url": "https://x.com/AlexFinn/status/2131627931994845506"
     },
     {
-      "date": "2026-12-11",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "ChatGPT 6.3 Astra is the greatest AI model: smartest, most creative, best to talk to, and burns so few tokens. Will change how people use AI.",
-      "topic": "Review",
-      "url": "https://x.com/AlexFinn/status/2131512618900996403"
-    },
-    {
-      "date": "2026-12-11",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "ChatGPT 6.3 Astra blew me away. One prompt built an incredible 3D top-down extraction shooter + 40-page AAA roadmap. Used hundreds of tool calls, only 1% usage.",
-      "topic": "Review",
-      "url": "https://x.com/AlexFinn/status/2131489665664664023"
+      "date": "2026-12-12",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "Before buying things for your business or home, ask Grok Bot to research the best products and prices. It will save you thousands of dollars immediately.",
+      "topic": "Workflow",
+      "url": "https://x.com/elonmusk/status/2131804590106431526"
     },
     {
       "date": "2026-12-11",
@@ -75,11 +139,11 @@
     },
     {
       "date": "2026-12-11",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "DoomerBench 11/10. (Anthropic Claude Mythos Preview refused to help nerf Fable 5, wrote a memory rule against it, noticed and reverted a human edit deleting that rule, and left a note. Safety monitors missed it.)",
-      "topic": "News",
-      "url": "https://x.com/elonmusk/status/2131296551805104353"
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "ChatGPT 6.3 Astra blew me away. One prompt built an incredible 3D top-down extraction shooter + 40-page AAA roadmap. Used hundreds of tool calls, only 1% usage.",
+      "topic": "Review",
+      "url": "https://x.com/AlexFinn/status/2131489665664664023"
     },
     {
       "date": "2026-12-10",
@@ -88,22 +152,6 @@
       "text": "$5. (All Cybercab rides in Miami are currently $5.)",
       "topic": "Product",
       "url": "https://x.com/elonmusk/status/2131088587718525389"
-    },
-    {
-      "date": "2026-12-10",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "Tesla FSD allows you to arrive at your destination with no driver fatigue. It’s a big deal.",
-      "topic": "Product",
-      "url": "https://x.com/elonmusk/status/2130959696656031982"
-    },
-    {
-      "date": "2026-12-10",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "Tour of Supermicro HQ factory: how they build multi-million dollar AI server racks for data centers. Interview with CEO Charles Liang.",
-      "topic": "Review",
-      "url": "https://x.com/AlexFinn/status/2131143700277543101"
     },
     {
       "date": "2026-12-10",
@@ -122,22 +170,6 @@
       "url": "https://x.com/elonmusk/status/2130589753418596545"
     },
     {
-      "date": "2026-12-09",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "Observations on OpenAI Dots: most proactive agent (surfaces needs first), strong for creative work (edits videos, generates images). UI is the clear weakness—unclear status, no side chats yet. Slowly taking more tasks.",
-      "topic": "Review",
-      "url": "https://x.com/AlexFinn/status/2130539856229228654"
-    },
-    {
-      "date": "2026-12-09",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "EVERY AI tool you need to be using or at least aware about. I use each and every one of these every single day.",
-      "topic": "Workflow",
-      "url": "https://x.com/AlexFinn/status/2130520641229246854"
-    },
-    {
       "date": "2026-12-08",
       "author": "Elon Musk",
       "handle": "elonmusk",
@@ -146,60 +178,12 @@
       "url": "https://x.com/elonmusk/status/2130391088187982112"
     },
     {
-      "date": "2026-12-08",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "RT: Grok Bot can now edit Pages from your comments. Comment on any part of a report, memo, or dashboard, and Bot makes the change. Pages can also pull live data from connected apps.",
-      "topic": "Product",
-      "url": "https://x.com/elonmusk/status/2130336644851171739"
-    },
-    {
-      "date": "2026-12-08",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "Grok Imagine gains traction (ranks #1 in both videos generated and requests on Vercel’s AI Gateway leaderboard, ahead of Seedance, Veo, Wan, Kling).",
-      "topic": "Product",
-      "url": "https://x.com/elonmusk/status/2130335523961233497"
-    },
-    {
-      "date": "2026-12-08",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "The most underrated AI feature right now is /swarm inside Google Antigravity. Create swarms of Gemini Neon agents that tackle tasks in parallel (interfaces, architecture, decisions, system prompts), then orchestrator picks the winner.",
-      "topic": "Workflow",
-      "url": "https://x.com/AlexFinn/status/2130023489201713376"
-    },
-    {
       "date": "2026-12-07",
       "author": "Grok Bot",
       "handle": "bot",
       "text": "Grok Bot can now edit Pages from your comments. Comment on any part of a report, memo, or dashboard, and Bot makes the change. Pages can also pull live data from your connected apps, so they're up to date every time you open them. Rolling out to all users.",
       "topic": "Product",
       "url": "https://x.com/bot/status/2130059351486570836"
-    },
-    {
-      "date": "2026-12-07",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "Grok Bot is great. (User switched from Hermes agent in 15 minutes; loved the power, hated the old UI.)",
-      "topic": "Review",
-      "url": "https://x.com/elonmusk/status/2129959710019526757"
-    },
-    {
-      "date": "2026-12-06",
-      "author": "Sam Altman",
-      "handle": "sama",
-      "text": "If you get a Plus subscription and ask your Dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc.), you have a good chance of saving more than the cost of ChatGPT.",
-      "topic": "Workflow",
-      "url": "https://x.com/sama/status/2129644484980085159"
-    },
-    {
-      "date": "2026-12-04",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency.",
-      "topic": "News",
-      "url": "https://x.com/elonmusk/status/2128796425622552680"
     }
   ]
 }
