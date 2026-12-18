@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-16T15:00:00Z",
+  "updatedAt": "2026-12-18T14:48:41Z",
   "posts": [
+    {
+      "date": "2026-12-18",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "Grok 1.7T in RL, releases next week as Grok 4.8 (major improvement over 4.7). 1.8T finishes next week → Grok 4.9 in 3-4 weeks. 3.6T (looped) starts training Christmas Eve. C++ stack driving production.",
+      "topic": "Roadmap",
+      "url": "https://x.com/elonmusk/status/2133743338071212488"
+    },
+    {
+      "date": "2026-12-18",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "Try Grok Bot: give it access to email and text messages, then ask what it can do to make your workflow more productive.",
+      "topic": "Workflow",
+      "url": "https://x.com/elonmusk/status/2133784622580527429"
+    },
+    {
+      "date": "2026-12-18",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "Cybercab is something special.",
+      "topic": "Product",
+      "url": "https://x.com/elonmusk/status/2133805106453770650"
+    },
+    {
+      "date": "2026-12-17",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "Bought M5 Ultra with 512GB memory for local models. Protect AI sovereignty before potential bans on open weights and cloud access.",
+      "topic": "News",
+      "url": "https://x.com/AlexFinn/status/2133627517567414325"
+    },
+    {
+      "date": "2026-12-17",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "ChatGPT Skydive real-time sports breakdown: analyzes football tape, formations, and play impact. Democratizes coaching.",
+      "topic": "Review",
+      "url": "https://x.com/AlexFinn/status/2133368235294966096"
+    },
+    {
+      "date": "2026-12-16",
+      "author": "Sam Altman",
+      "handle": "sama",
+      "text": "We made 6.3 Astra which can make you a mini flying car from a 140 character prompt.",
+      "topic": "Product",
+      "url": "https://x.com/sama/status/2133338112294302061"
+    },
     {
       "date": "2026-12-16",
       "author": "Elon Musk",
@@ -24,14 +72,6 @@
       "text": "Grok Bot upgrades: code mode turns routines into repeatable scripts. Twice as fast, 30% fewer tokens on complex tasks.",
       "topic": "Product",
       "url": "https://x.com/elonmusk/status/2132974018571681861"
-    },
-    {
-      "date": "2026-12-15",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "It will be a wild ride! (on the invisible AI frontier)",
-      "topic": "News",
-      "url": "https://x.com/elonmusk/status/2132980224761688469"
     },
     {
       "date": "2026-12-15",
@@ -160,30 +200,6 @@
       "text": "Download every top open model from Hugging Face now. A bipartisan KYC bill for open-weights models is coming; you may not have the right in 3 years.",
       "topic": "News",
       "url": "https://x.com/AlexFinn/status/2130824076981870689"
-    },
-    {
-      "date": "2026-12-09",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "RT: Sequoia's Shaun Maguire says Grok Bot stands out for everyday use: its UI is \"the best in the business right now.\"",
-      "topic": "Review",
-      "url": "https://x.com/elonmusk/status/2130589753418596545"
-    },
-    {
-      "date": "2026-12-08",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "What I mean by super intelligence and robotics enabling universal epic income is that everyone can live a better life than any billionaire can today! That’s our goal with Grok and Optimus: making a future that you love.",
-      "topic": "Roadmap",
-      "url": "https://x.com/elonmusk/status/2130391088187982112"
-    },
-    {
-      "date": "2026-12-07",
-      "author": "Grok Bot",
-      "handle": "bot",
-      "text": "Grok Bot can now edit Pages from your comments. Comment on any part of a report, memo, or dashboard, and Bot makes the change. Pages can also pull live data from your connected apps, so they're up to date every time you open them. Rolling out to all users.",
-      "topic": "Product",
-      "url": "https://x.com/bot/status/2130059351486570836"
     }
   ]
 }
