@@ -1,11 +1,75 @@
 {
-  "updatedAt": "2026-12-18T14:48:41Z",
+  "updatedAt": "2026-12-21T15:05:19Z",
   "posts": [
+    {
+      "date": "2026-12-21",
+      "author": "Sam Altman",
+      "handle": "sama",
+      "text": "OpenAI Voyager launches with GPT-Ada, a highly capable new model for scientific discovery, invention, chip design, software engineering, and more. Learnings will flow to public models.",
+      "topic": "Product",
+      "url": "https://x.com/sama/status/2135018874408239401"
+    },
+    {
+      "date": "2026-12-21",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "ChatGPT Persistent mode is a cheat code. Act as a gardener: plant seeds and return to fully grown results. Use for known end-states, deep research, or architecture experiments.",
+      "topic": "Workflow",
+      "url": "https://x.com/AlexFinn/status/2134916992146792529"
+    },
+    {
+      "date": "2026-12-21",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "Grok Bot-to-Bot transfer works (including voice call transfers on iOS).",
+      "topic": "Product",
+      "url": "https://x.com/elonmusk/status/2134817823499456965"
+    },
+    {
+      "date": "2026-12-20",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "Sharing data to improve Grok Bot is appreciated. Focus is on failure cases. Wednesday Q&A with the SpaceX team on making Bot more useful.",
+      "topic": "Product",
+      "url": "https://x.com/elonmusk/status/2134718289553346720"
+    },
+    {
+      "date": "2026-12-20",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "\u201cTraining on your data\u201d for Grok Bot means reviewing failure cases to fix bugs \u2014 same approach as Tesla FSD. We need the hard examples, not more easy successes.",
+      "topic": "Product",
+      "url": "https://x.com/elonmusk/status/2134671113447731499"
+    },
+    {
+      "date": "2026-12-20",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "ChatGPT 6.3 Persistent mode is extremely powerful yet underused. It runs an AI agent toward a goal 24/7. More progress last week than the prior year.",
+      "topic": "Review",
+      "url": "https://x.com/AlexFinn/status/2134501006142820436"
+    },
+    {
+      "date": "2026-12-19",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "Only 6% of US households pay for AI. Adoption growth will drive massive compute demand. Still buying high-end local hardware (Mac Studios) despite rising prices.",
+      "topic": "News",
+      "url": "https://x.com/AlexFinn/status/2134392493760467272"
+    },
+    {
+      "date": "2026-12-19",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "In some ways Meta\u2019s new open model is better than Fable 5. Open weights of that caliber on your desk is a singularity moment.",
+      "topic": "Review",
+      "url": "https://x.com/AlexFinn/status/2134148180380102930"
+    },
     {
       "date": "2026-12-18",
       "author": "Elon Musk",
       "handle": "elonmusk",
-      "text": "Grok 1.7T in RL, releases next week as Grok 4.8 (major improvement over 4.7). 1.8T finishes next week → Grok 4.9 in 3-4 weeks. 3.6T (looped) starts training Christmas Eve. C++ stack driving production.",
+      "text": "Grok 1.7T in RL, releases next week as Grok 4.8 (major improvement over 4.7). 1.8T finishes next week \u2192 Grok 4.9 in 3-4 weeks. 3.6T (looped) starts training Christmas Eve. C++ stack driving production.",
       "topic": "Roadmap",
       "url": "https://x.com/elonmusk/status/2133743338071212488"
     },
@@ -16,14 +80,6 @@
       "text": "Try Grok Bot: give it access to email and text messages, then ask what it can do to make your workflow more productive.",
       "topic": "Workflow",
       "url": "https://x.com/elonmusk/status/2133784622580527429"
-    },
-    {
-      "date": "2026-12-18",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "Cybercab is something special.",
-      "topic": "Product",
-      "url": "https://x.com/elonmusk/status/2133805106453770650"
     },
     {
       "date": "2026-12-17",
@@ -77,7 +133,7 @@
       "date": "2026-12-15",
       "author": "Alex Finn",
       "handle": "AlexFinn",
-      "text": "Video game industry is the single biggest opportunity in AI. Developers refuse it; solo AI builders will overthrow the $100B+ industry. Building multiplayer extraction shooter.",
+      "text": "Video game industry is the single biggest opportunity in AI. Developers refuse it; solo AI builders will overthrow the $100B+ industry.",
       "topic": "Review",
       "url": "https://x.com/AlexFinn/status/2132927656756924780"
     },
@@ -93,7 +149,7 @@
       "date": "2026-12-15",
       "author": "Alex Finn",
       "handle": "AlexFinn",
-      "text": "ChatGPT Skydive is AGI. Nonstop use; can't find a single computer task it can't do better and faster than humans. 20 iPhone-level moments.",
+      "text": "ChatGPT Skydive is AGI. Nonstop use; can't find a single computer task it can't do better and faster than humans.",
       "topic": "Review",
       "url": "https://x.com/AlexFinn/status/2132637702671700199"
     },
@@ -133,7 +189,7 @@
       "date": "2026-12-14",
       "author": "Elon Musk",
       "handle": "elonmusk",
-      "text": "Tesla Christmas/Holiday Update with FSD V15.1.1. Includes Grok Bot features, Santa Mode, rearview camera, popup map. Polished and confident.",
+      "text": "Tesla Christmas/Holiday Update with FSD V15.1.1. Includes Grok Bot features, Santa Mode, rearview camera, popup map.",
       "topic": "Product",
       "url": "https://x.com/elonmusk/status/2132359523713376745"
     },
@@ -144,62 +200,6 @@
       "text": "Cybercab V1 is extreme optimization of fully-loaded cost per mile. All cars produced with AI4 are capable of being a Robotaxi.",
       "topic": "Roadmap",
       "url": "https://x.com/elonmusk/status/2132279060260642980"
-    },
-    {
-      "date": "2026-12-12",
-      "author": "Sam Altman",
-      "handle": "sama",
-      "text": "6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots, and even order you a lobster salad.",
-      "topic": "Product",
-      "url": "https://x.com/sama/status/2131870791688175710"
-    },
-    {
-      "date": "2026-12-12",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "ChatGPT 6.3 Astra is simply the greatest AI model ever made. Intelligence, eagerness, joy to work with. Video covers everything to get the most out of it.",
-      "topic": "Review",
-      "url": "https://x.com/AlexFinn/status/2131627931994845506"
-    },
-    {
-      "date": "2026-12-12",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "Before buying things for your business or home, ask Grok Bot to research the best products and prices. It will save you thousands of dollars immediately.",
-      "topic": "Workflow",
-      "url": "https://x.com/elonmusk/status/2131804590106431526"
-    },
-    {
-      "date": "2026-12-11",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "Tesla has superhuman vision. (FSD 15.0.3 sees every lane line and vehicle in thick fog where the human driver can barely make out the car ahead.)",
-      "topic": "Product",
-      "url": "https://x.com/elonmusk/status/2131301200020848782"
-    },
-    {
-      "date": "2026-12-11",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "ChatGPT 6.3 Astra blew me away. One prompt built an incredible 3D top-down extraction shooter + 40-page AAA roadmap. Used hundreds of tool calls, only 1% usage.",
-      "topic": "Review",
-      "url": "https://x.com/AlexFinn/status/2131489665664664023"
-    },
-    {
-      "date": "2026-12-10",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "$5. (All Cybercab rides in Miami are currently $5.)",
-      "topic": "Product",
-      "url": "https://x.com/elonmusk/status/2131088587718525389"
-    },
-    {
-      "date": "2026-12-10",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "Download every top open model from Hugging Face now. A bipartisan KYC bill for open-weights models is coming; you may not have the right in 3 years.",
-      "topic": "News",
-      "url": "https://x.com/AlexFinn/status/2130824076981870689"
     }
   ]
 }
