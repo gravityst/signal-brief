@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-21T15:05:19Z",
+  "updatedAt": "2026-12-23T14:51:49Z",
   "posts": [
+    {
+      "date": "2026-12-23",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "2027 will be super weird (on Anthropic running mostly via multi-agent systems with minimal human coding).",
+      "topic": "News",
+      "url": "https://x.com/elonmusk/status/2135549533555662937"
+    },
+    {
+      "date": "2026-12-22",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "Gift Grok Bot to friends & family. Weekly limits doubled through Jan 4.",
+      "topic": "Product",
+      "url": "https://x.com/elonmusk/status/2135516928831574522"
+    },
+    {
+      "date": "2026-12-22",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "Text your @Bot! Grok Bot is now in iMessage (direct or group chats).",
+      "topic": "Product",
+      "url": "https://x.com/elonmusk/status/2135443345250148566"
+    },
+    {
+      "date": "2026-12-22",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "The 1.8T looped model finishes training this week. It’s legit. The 3.6T looped starts end of week (great teacher / RL evaluator, too big to serve efficiently).",
+      "topic": "Roadmap",
+      "url": "https://x.com/elonmusk/status/2135246488980639990"
+    },
+    {
+      "date": "2026-12-22",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "Don't download others' skills. 80% slop that pollutes context, 20% malware risk. Models are smart enough; have them create their own if needed. Biggest attack vector right now.",
+      "topic": "Workflow",
+      "url": "https://x.com/AlexFinn/status/2135438268816892177"
+    },
+    {
+      "date": "2026-12-22",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "33 local Meta Glimmer 1.5 agents in a swarm approaching frontier intelligence. Running 100% locally/offline/privately across Mac Studios, DGX Sparks, RTX, etc. Own your compute.",
+      "topic": "Workflow",
+      "url": "https://x.com/AlexFinn/status/2135304381356773530"
+    },
+    {
+      "date": "2026-12-22",
+      "author": "SpaceX Super Intelligence",
+      "handle": "SpaceXSI",
+      "text": "Leader in Forrester Wave for Agentic Development Platforms Q4 2026. Top scores in Current Offering, Strategy, Security/Privacy, Multiagent Orchestration, Model Choice.",
+      "topic": "News",
+      "url": "https://x.com/SpaceXSI/status/2135486869874081979"
+    },
     {
       "date": "2026-12-21",
       "author": "Sam Altman",
@@ -16,6 +72,22 @@
       "text": "ChatGPT Persistent mode is a cheat code. Act as a gardener: plant seeds and return to fully grown results. Use for known end-states, deep research, or architecture experiments.",
       "topic": "Workflow",
       "url": "https://x.com/AlexFinn/status/2134916992146792529"
+    },
+    {
+      "date": "2026-12-21",
+      "author": "Alex Finn",
+      "handle": "AlexFinn",
+      "text": "Claude Opus 5.6 is the scariest model ever.",
+      "topic": "Review",
+      "url": "https://x.com/AlexFinn/status/2135144234915078148"
+    },
+    {
+      "date": "2026-12-21",
+      "author": "SpaceX Super Intelligence",
+      "handle": "SpaceXSI",
+      "text": "Joined the Frontier Model Forum with NVIDIA to strengthen industry safeguards for superintelligence.",
+      "topic": "News",
+      "url": "https://x.com/SpaceXSI/status/2135090250452173173"
     },
     {
       "date": "2026-12-21",
@@ -90,14 +162,6 @@
       "url": "https://x.com/AlexFinn/status/2133627517567414325"
     },
     {
-      "date": "2026-12-17",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "ChatGPT Skydive real-time sports breakdown: analyzes football tape, formations, and play impact. Democratizes coaching.",
-      "topic": "Review",
-      "url": "https://x.com/AlexFinn/status/2133368235294966096"
-    },
-    {
       "date": "2026-12-16",
       "author": "Sam Altman",
       "handle": "sama",
@@ -114,28 +178,12 @@
       "url": "https://x.com/elonmusk/status/2133128893729317371"
     },
     {
-      "date": "2026-12-16",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "ChatGPT Skydive is the biggest product release of 2026 and potentially AGI. Video covers 11 mind-blowing use cases.",
-      "topic": "Review",
-      "url": "https://x.com/AlexFinn/status/2132989727003558079"
-    },
-    {
       "date": "2026-12-15",
       "author": "Elon Musk",
       "handle": "elonmusk",
       "text": "Grok Bot upgrades: code mode turns routines into repeatable scripts. Twice as fast, 30% fewer tokens on complex tasks.",
       "topic": "Product",
       "url": "https://x.com/elonmusk/status/2132974018571681861"
-    },
-    {
-      "date": "2026-12-15",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "Video game industry is the single biggest opportunity in AI. Developers refuse it; solo AI builders will overthrow the $100B+ industry.",
-      "topic": "Review",
-      "url": "https://x.com/AlexFinn/status/2132927656756924780"
     },
     {
       "date": "2026-12-15",
@@ -146,60 +194,12 @@
       "url": "https://x.com/elonmusk/status/2132729718835425443"
     },
     {
-      "date": "2026-12-15",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "ChatGPT Skydive is AGI. Nonstop use; can't find a single computer task it can't do better and faster than humans.",
-      "topic": "Review",
-      "url": "https://x.com/AlexFinn/status/2132637702671700199"
-    },
-    {
-      "date": "2026-12-14",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "DeepSeek-V4.1-Flash open-sourced. Rivals larger models on SWE Sweep, Sonnet 5.5 level. Approaching RSI. China not slowing down.",
-      "topic": "News",
-      "url": "https://x.com/AlexFinn/status/2132560240285790297"
-    },
-    {
       "date": "2026-12-14",
       "author": "Sam Altman",
       "handle": "sama",
       "text": "Chat and Work now one simplified experience in ChatGPT. Higher reasoning auto for complex tasks; built-in browser and file create/edit. Rolling out to Pro.",
       "topic": "Product",
       "url": "https://x.com/sama/status/2132547936395403413"
-    },
-    {
-      "date": "2026-12-14",
-      "author": "Alex Finn",
-      "handle": "AlexFinn",
-      "text": "Taste has been solved by ChatGPT 6.3 Astra. No longer the moat. Now the moat is ambition. Astra built a full-featured game autonomously over 30 hours.",
-      "topic": "Review",
-      "url": "https://x.com/AlexFinn/status/2132411716168302695"
-    },
-    {
-      "date": "2026-12-14",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "Access your Grok Bots from your Tesla! They can send texts (with emojis), talk to each bot, and check status at a glance.",
-      "topic": "Product",
-      "url": "https://x.com/elonmusk/status/2132311336210035130"
-    },
-    {
-      "date": "2026-12-14",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "Tesla Christmas/Holiday Update with FSD V15.1.1. Includes Grok Bot features, Santa Mode, rearview camera, popup map.",
-      "topic": "Product",
-      "url": "https://x.com/elonmusk/status/2132359523713376745"
-    },
-    {
-      "date": "2026-12-14",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "Cybercab V1 is extreme optimization of fully-loaded cost per mile. All cars produced with AI4 are capable of being a Robotaxi.",
-      "topic": "Roadmap",
-      "url": "https://x.com/elonmusk/status/2132279060260642980"
     }
   ]
 }
