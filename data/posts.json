@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-23T14:51:49Z",
+  "updatedAt": "2026-12-25T14:55:00Z",
   "posts": [
+    {
+      "date": "2026-12-24",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "text": "Grok 4.8 will be the 1.8T looped model (far outperformed 1.7T unlooped). Now in RL and climbing; beta shortly after Christmas. 3.6T looped has started training with more unique data (~20 days to completion).",
+      "topic": "Roadmap",
+      "url": "https://x.com/elonmusk/status/2136222634945790377"
+    },
+    {
+      "date": "2026-12-23",
+      "author": "Sam Altman",
+      "handle": "sama",
+      "text": "Urgent moment for AI: models smarter than people in important ways. Proposes federal agency focused on frontier systems for safety standards, capability limits, and broad access. OpenAI has slowed capability gains for safety.",
+      "topic": "News",
+      "url": "https://x.com/sama/status/2135841878721589325"
+    },
     {
       "date": "2026-12-23",
       "author": "Elon Musk",
@@ -24,14 +40,6 @@
       "text": "Text your @Bot! Grok Bot is now in iMessage (direct or group chats).",
       "topic": "Product",
       "url": "https://x.com/elonmusk/status/2135443345250148566"
-    },
-    {
-      "date": "2026-12-22",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "The 1.8T looped model finishes training this week. It’s legit. The 3.6T looped starts end of week (great teacher / RL evaluator, too big to serve efficiently).",
-      "topic": "Roadmap",
-      "url": "https://x.com/elonmusk/status/2135246488980639990"
     },
     {
       "date": "2026-12-22",
@@ -176,30 +184,6 @@
       "text": "Neuralink user used Grok Bot to build a bed control app and moved it. Living proof of implant + AI.",
       "topic": "Product",
       "url": "https://x.com/elonmusk/status/2133128893729317371"
-    },
-    {
-      "date": "2026-12-15",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "Grok Bot upgrades: code mode turns routines into repeatable scripts. Twice as fast, 30% fewer tokens on complex tasks.",
-      "topic": "Product",
-      "url": "https://x.com/elonmusk/status/2132974018571681861"
-    },
-    {
-      "date": "2026-12-15",
-      "author": "Elon Musk",
-      "handle": "elonmusk",
-      "text": "Make and manage apps with Grok Bot. Build and deploy apps with hosting, database, and user sign-in built in.",
-      "topic": "Product",
-      "url": "https://x.com/elonmusk/status/2132729718835425443"
-    },
-    {
-      "date": "2026-12-14",
-      "author": "Sam Altman",
-      "handle": "sama",
-      "text": "Chat and Work now one simplified experience in ChatGPT. Higher reasoning auto for complex tasks; built-in browser and file create/edit. Rolling out to Pro.",
-      "topic": "Product",
-      "url": "https://x.com/sama/status/2132547936395403413"
     }
   ]
 }
